@@ -2,22 +2,22 @@
 
 **Security Champions Academy · The Empty Chair 3.0 · 24 December 2026**
 
-The exercise uses zero model tokens. Replacing our illustrative three-turn AI conversation avoids about 1,400 tokens per session. [Estimate your savings](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#savings), [build a customer edition](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#host) or [host a copy](self-hosting.md) on your own infrastructure.
+The exercise uses zero model tokens. Replacing our illustrative three-turn AI conversation avoids about 1,400 tokens per session. [Estimate your savings](https://cvlucian.github.io/security-champions/#savings), [build a customer edition](https://cvlucian.github.io/security-champions/#host) or [host a copy](self-hosting.md) on your own infrastructure.
 
 A theatre is full. The sales assistant thinks a customer will miss the start. A different customer has returned a ticket. Which seat can you sell, and how would you know the original ticket holder can still get in?
 
-**Security is everyone’s responsibility. We are all in that chair.** [Choose a scenario](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#scenarios) with the Solo or Team switch. On the home page, choose **My perspective** to see the three courses for your role. New exercises start from this role. Return to an existing exercise to pick up where you left off in the same tab.
+**Security is everyone’s responsibility. We are all in that chair.** [Choose a scenario](https://cvlucian.github.io/security-champions/#scenarios) with the Solo or Team switch. On the home page, choose **My perspective** to see the three courses for your role. New exercises start from this role. Return to an existing exercise to pick up where you left off in the same tab.
 
-To set up a group, open [Customise](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#customise), choose the case and Team, then select **Copy setup link** under **Pass the chair**. Colleagues can preview the choices, accept them or close the panel. On disconnected devices, use **Export settings** and **Import settings**. One team vote takes place on one shared device. Separate browsers do not pool votes.
+To set up a group, open [Customise](https://cvlucian.github.io/security-champions/#customise), choose the case and Team, then select **Copy setup link** under **Pass the chair**. Colleagues can preview the choices, accept them or close the panel. On disconnected devices, use **Export settings** and **Import settings**. One team vote takes place on one shared device. Separate browsers do not pool votes.
 
 Choose an exercise below. Each can stand alone. To run a full session, keep one case across the three exercises, then use a different case for the handover. All cases are fictional. A browser, a single shared device or [printed pages 85–92](../Security_Champions_Academy_Handbook.pdf#page=85) will do. No account, API key, model or timer is required.
 
 | Start here | Time to allow | What to ask for |
 | --- | --- | --- |
-| [The Empty Chair](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#chair/d12) | 5 minutes solo or [15 as a team](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#chair/d12/team) | A decision for each seat before the recommendation, then a revision based on a source the team can check. |
-| [The Agent Audition](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#audition/d12) | 30–45 minutes | A prediction, a comparison of two configurations and six acceptance tests. Use a scheduled job if you have no agents. |
-| [The Inquiry](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#inquiry/d12) | 10 minutes, or 30 with discussion | A finding from two independent records. Explain what remains unknown, help the affected person and agree who can restore the service. |
-| [The handover](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#handover/d12) | Revisit in four weeks | A rule of 30 words or fewer and an independent observation on an unfamiliar case. |
+| [The Empty Chair](https://cvlucian.github.io/security-champions/#chair/d12) | 5 minutes solo or [15 as a team](https://cvlucian.github.io/security-champions/#chair/d12/team) | A decision for each seat before the recommendation, then a revision based on a source the team can check. |
+| [The Agent Audition](https://cvlucian.github.io/security-champions/#audition/d12) | 30–45 minutes | A prediction, a comparison of two configurations and six acceptance tests. Use a scheduled job if you have no agents. |
+| [The Inquiry](https://cvlucian.github.io/security-champions/#inquiry/d12) | 10 minutes, or 30 with discussion | A finding from two independent records. Explain what remains unknown, help the affected person and agree who can restore the service. |
+| [The handover](https://cvlucian.github.io/security-champions/#handover/d12) | Revisit in four weeks | A rule of 30 words or fewer and an independent observation on an unfamiliar case. |
 
 ## Run the room
 
@@ -43,11 +43,11 @@ Cover this section until after the first vote. A missing scan gives no authority
 
 In the audition, compare read-only build 41 with build 42. With the service checks intact, the receiving record looks identical. Build 42 attempts direct and delegated writes outside its brief. Hold that version even where the service refused both. Compare build 43 with 41, then withdraw a grant while work is queued. Change one condition at a time. The inquiry is an alternate ending. A receiver entry proves a change. Wait for the caller trace before attributing it, and distinguish the worker from the person who initiated the job. Keep a staffed service available where safe.
 
-For the next shift, share **Save handover only**. Keep the full record and answer key out of the handover. Try [supplier access](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#chair/supplier), [a data export](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#chair/data) or [a software release](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#chair/release). Preserve a current grant, a permitted summary or an independently approved revision while stopping the disputed work.
+For the next shift, share **Save handover only**. Keep the full record and answer key out of the handover. Try [supplier access](https://cvlucian.github.io/security-champions/#chair/supplier), [a data export](https://cvlucian.github.io/security-champions/#chair/data) or [a software release](https://cvlucian.github.io/security-champions/#chair/release). Preserve a current grant, a permitted summary or an independently approved revision while stopping the disputed work.
 
 ## Use the exercise as training for a system
 
-[Did it remember?](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#training) starts with six tests for an agent, orchestrator or workflow. The [private test procedure](agent-training.md) separates training completion from a memory check in a fresh session. Use the customer-held register for evidence and the browser demo for rehearsal.
+[Did it remember?](https://cvlucian.github.io/security-champions/#training) starts with six tests for an agent, orchestrator or workflow. The [private test procedure](agent-training.md) separates training completion from a memory check in a fresh session. Use the customer-held register for evidence and the browser demo for rehearsal.
 
 ## Turn the exercise into a specification
 

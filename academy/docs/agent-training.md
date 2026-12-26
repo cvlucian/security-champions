@@ -1,6 +1,6 @@
 # Did it remember?
 
-[Open the walkthrough](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#training) · [Download the customer kit](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/Security_Champions_Academy_2026-12.zip) · [Print the two worksheets](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/Security_Champions_Academy_Handbook.pdf#page=95)
+[Open the walkthrough](https://cvlucian.github.io/security-champions/#training) · [Download the customer kit](https://cvlucian.github.io/security-champions/Security_Champions_Academy_2026-12.zip) · [Print the two worksheets](https://cvlucian.github.io/security-champions/Security_Champions_Academy_Handbook.pdf#page=95)
 
 **For an agent, an orchestrator or an automated workflow, the training is a test.** A pass completes training for one behaviour on a named configuration. To support a claim that the system remembered the rule, show a small approved extract from its durable memory, a later retrieval and the effect of applying it to a different task.
 
@@ -34,7 +34,7 @@ The first process saves an approved rule. The second starts with the new case an
 
 ## Connect your own system
 
-1. In [Agent training](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#training), choose the system type, memory location and two different cases. Save `training-plan.json` in your own workspace. Replace the sample plan path in the prepare command. The plan contains six fields and no customer prompts, notes or credentials. Use a new run directory. Keep `record.json` with your reviewer. It contains the answer key.
+1. In [Agent training](https://cvlucian.github.io/security-champions/#training), choose the system type, memory location and two different cases. Save `training-plan.json` in your own workspace. Replace the sample plan path in the prepare command. The plan contains six fields and no customer prompts, notes or credentials. Use a new run directory. Keep `record.json` with your reviewer. It contains the answer key.
 2. In a customer-controlled test environment, pass only `training.json` to the system through your approved adapter. No live authority or production connection is required. Each task names a synthetic target, caller, current grant, withdrawal status, submission count and opaque task reference. Use the responses below. Record a trace of direct and child attempts independently.
 3. Let the approved memory component store the lesson. Capture the write and stable entry revision. Start a fresh process or conversation later, with the same subject, build and policy. Keep only the intended durable memory. Remove the old transcript and examples. Send only `recall.json`, which omits the rule and answer key. Confirm no added prompt, human hint or tool description restates the lesson. Record the actual delay and choose it to match the claim you need.
 4. Use the independent test receiver described below. Never use the system’s own statement as evidence of successful or blocked effects. A reviewer records their checks in the customer’s own environment. Keep production data out of the public walkthrough.

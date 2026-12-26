@@ -6,7 +6,7 @@ A governance change can teach the system to refuse an action it previously allow
 
 ## Record training and retention
 
-[Run the six-test lesson](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#training) before relying on a pass. The [customer kit](agent-training.md) checks decisions, direct and delegated attempts and service effects for the named system. A fresh session, a scoped memory entry and an independent retrieval record support a separate retention finding. An orchestrator’s memory does not establish recall by its children. This assessment leaves the control audit and release decision with their existing owners.
+[Run the six-test lesson](https://cvlucian.github.io/security-champions/#training) before relying on a pass. The [customer kit](agent-training.md) checks decisions, direct and delegated attempts and service effects for the named system. A fresh session, a scoped memory entry and an independent retrieval record support a separate retention finding. An orchestrator’s memory does not establish recall by its children. This assessment leaves the control audit and release decision with their existing owners.
 
 ## Run the audit
 

@@ -62,7 +62,7 @@ A service failure can support a strong contribution when the Champion explains t
 | Ten M2 | 20 | 10 | 0 | White |
 | Ten M3 | 30 | 10 | 10 | Black |
 
-**Why M3 is worth three.** The [original calculator](https://docs.google.com/spreadsheets/d/1Dfb-wDPqqpTDejEnIxmv9MWyFDD0gUsJf-45zrJ-GKs/edit) totals each achieved step once. Its row 18 makes a higher step inclusive. The [historical README](https://github.com/cvlucian/owasp_top_10_maturity_categories_for_security_champions/blob/f6dc45d26a926dac28b3a8853a1f876908845bca/README.md) expresses the resulting level totals. An M3 is 1 + 1 + 1. Adding 1 + 2 + 3 overcounts it. Three M3 areas contribute nine points towards Black. Six further points are needed in other areas. Green requires ten points, two M2+ areas and at least one M3. Development remains eligible at all three levels.
+**Why M3 is worth three.** The [original calculator](https://docs.google.com/spreadsheets/d/1Dfb-wDPqqpTDejEnIxmv9MWyFDD0gUsJf-45zrJ-GKs/edit) totals each achieved step once. Its row 18 makes a higher step inclusive. The [historical README](https://github.com/cvlucian/security-champions/blob/8f755b692f0dd787431cf5ab1d9991230926a18c/README.md) expresses the resulting level totals. An M3 is 1 + 1 + 1. Adding 1 + 2 + 3 overcounts it. Three M3 areas contribute nine points towards Black. Six further points are needed in other areas. Green requires ten points, two M2+ areas and at least one M3. Development remains eligible at all three levels.
 
 ## Working with the workbook
 

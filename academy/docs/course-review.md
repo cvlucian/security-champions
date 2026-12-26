@@ -1,6 +1,6 @@
 # Security Champions Academy · course review
 
-Community edition 2026.12 · 21 December 2026 · [Open a 15-minute workshop](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#workshop) · [Handbook](../Security_Champions_Academy_Handbook.pdf)
+Community edition 2026.12 · 21 December 2026 · [Open a 15-minute workshop](https://cvlucian.github.io/security-champions/#workshop) · [Handbook](../Security_Champions_Academy_Handbook.pdf)
 
 This page records the earlier 18-course workshop update. For the nine additions, 27-course release checks and printable index on page 55, see the [AI-native review](ai-native.md).
 
@@ -10,7 +10,7 @@ Each of the 18 courses now has a team exercise. Start with a real decision from 
 
 ### Pass one · relevance
 
-Each case needs a decision the learner can make, an obligation that survives an interruption and a way to show the outcome. The exercise column points to related practice in the wider [60-exercise catalogue](https://github.com/cvlucian/owasp_top_10_maturity_categories_for_security_champions/blob/master/docs/exercises.md). Some use a different service to test whether the learner can apply the idea elsewhere.
+Each case needs a decision the learner can make, an obligation that survives an interruption and a way to show the outcome. The exercise column points to related practice in the wider [60-exercise catalogue](https://github.com/cvlucian/security-champions/blob/master/docs/exercises.md). Some use a different service to test whether the learner can apply the idea elsewhere.
 
 | Course | Decision to rehearse | What the observer should see | Exercise | Sheet |
 | --- | --- | --- | --- | --- |

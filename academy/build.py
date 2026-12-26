@@ -25,7 +25,7 @@ def brand_html(html, hosted):
         preview = """<meta property="og:type" content="website">
 <meta property="og:title" content="Security Champions Academy">
 <meta property="og:description" content="Security is everyone’s responsibility. We are all in that chair. Make a decision in five minutes, run a team exercise or test your agent.">
-<meta property="og:image" content="https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/SCA-avatar.png">
+<meta property="og:image" content="https://cvlucian.github.io/security-champions/SCA-avatar.png">
 <meta property="og:image:width" content="1024">
 <meta property="og:image:height" content="1024">
 <meta property="og:image:alt" content="The Guardian Owl of Security Champions Academy">

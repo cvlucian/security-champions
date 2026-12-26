@@ -1,22 +1,26 @@
 # Version history
 
+## New address · 26 December 2026
+
+- The project moved to [github.com/cvlucian/security-champions](https://github.com/cvlucian/security-champions) and its website to [cvlucian.github.io/security-champions](https://cvlucian.github.io/security-champions/). Version 3 stays free and online there. The next version is [Securi Fu](https://securi.foo).
+
 ## Security Champions Academy · The Empty Chair 3.0 · 24 December 2026
 
-- Rebuilt the [website](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/) around the empty theatre seat. Four illustrated scenarios support solo decisions and team voting. Each of nine perspectives suggests three courses.
+- Rebuilt the [website](https://cvlucian.github.io/security-champions/) around the empty theatre seat. Four illustrated scenarios support solo decisions and team voting. Each of nine perspectives suggests three courses.
 - Added five lighting choices, Cinema, Compact and Focus layouts, three text sizes, two typefaces and a motion control. The Academy respects reduced motion on the device.
 - Added portable settings and optional device preferences on the hosted site. **Pass the chair** creates a preview link containing only eight selected values. Customer details and training evidence stay outside this link.
 - Bundled local fonts and artwork with the single-file reader and customer edition. The 27 courses, assessment criteria, controls and handbook retain their previous content.
 
 ## Security Champions Academy · Agent training and recall · 23 December 2026
 
-- Added [Did it remember?](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#training) and a [private customer test kit](academy/docs/agent-training.md). Training is assessed through six decisions with independent service observations. A separate test checks recall in another case.
+- Added [Did it remember?](https://cvlucian.github.io/security-champions/#training) and a [private customer test kit](academy/docs/agent-training.md). Training is assessed through six decisions with independent service observations. A separate test checks recall in another case.
 - Added a two-process example with a memory-disabled control, an answer-free follow-up, a local checker and a shareable summary. The underlying evidence remains with the customer.
 - Added handbook pages 95–96. All 27 courses and existing controls remain available.
 
 ## Security Champions Academy · Customer hosting and token savings · 23 December 2026
 
-- Added a [token calculator](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#savings) with a reproducible three-turn D12 comparison, an option for actual session totals and a zero baseline for existing human-led training.
-- Added a [customer edition builder](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#host) that produces a self-contained HTML file and a reusable JSON profile. Use your own policy, record, owner and escalation route across the four practice scenarios.
+- Added a [token calculator](https://cvlucian.github.io/security-champions/#savings) with a reproducible three-turn D12 comparison, an option for actual session totals and a zero baseline for existing human-led training.
+- Added a [customer edition builder](https://cvlucian.github.io/security-champions/#host) that produces a self-contained HTML file and a reusable JSON profile. Use your own policy, record, owner and escalation route across the four practice scenarios.
 - Added local policy notes by exercise, customer details in private test exports and a [self-hosting guide](academy/docs/self-hosting.md). The handbook now includes planning sheets on pages 93–94. Courses, answer keys and the six-test technical rubric are unchanged.
 
 ## Security Champions Academy · The Empty Chair · 22 December 2026
@@ -32,20 +36,20 @@
 
 ## Security Champions Academy · AI-native engineering · 21 December 2026
 
-- Published [GitHub Pages](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/) with anonymous practice and optional GitHub handle verification for local exports. The existing hosted edition remains available.
+- Published [GitHub Pages](https://cvlucian.github.io/security-champions/) with anonymous practice and optional GitHub handle verification for local exports. The existing hosted edition remains available.
 - Added [nine courses](academy/docs/ai-native.md), four learning paths, 36 questions, nine workshops and nine follow-up exercises. The workflow selector covers 11 profiles and 33 security checks aligned with AWS Labs AI-DLC Workflows v2.12.0.
-- Added three release challenges playable in 5, 15 or 30 minutes and [a ten-minute acceptance test game](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#trial). Expanded the handbook to 84 pages and retained the previous lesson and workshop page numbers.
-- Published a [five-provider comparison and SWOT](academy/docs/market-study.md). The existing score method, agent controls and historical materials are unchanged.
+- Added three release challenges playable in 5, 15 or 30 minutes and [a ten-minute acceptance test game](https://cvlucian.github.io/security-champions/#trial). Expanded the handbook to 84 pages and retained the previous lesson and workshop page numbers.
+- The existing score method, agent controls and historical materials are unchanged.
 
 ## Security Champions Academy · workshop update · 21 December 2026
 
-- Added [15-minute workshops](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#workshop) to every course and 18 printable facilitator sheets. Kept the original lesson and answer page numbers.
+- Added [15-minute workshops](https://cvlucian.github.io/security-champions/#workshop) to every course and 18 printable facilitator sheets. Kept the original lesson and answer page numbers.
 - Reviewed all courses, aligned the practicals, strengthened the six coding exercises to 48 checks and made each decision lab respond to its own disruption. See the [review record](academy/docs/course-review.md).
 - Updated the teaching crosswalk to 1.0-rc2. Private adopters should retain prior evidence, plan course reassignment and reassess against the revised control set. The original 2.0 scoring and historical files are unchanged.
 
 ## Security Champions Academy · 2026.12 · 21 December 2026
 
-- Published the [free Academy](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/) with five learning paths, 18 courses, six decision labs, six coding workshops and a [teaching handbook](academy/Security_Champions_Academy_Handbook.pdf).
+- Published the [free Academy](https://cvlucian.github.io/security-champions/) with five learning paths, 18 courses, six decision labs, six coding workshops and a [teaching handbook](academy/Security_Champions_Academy_Handbook.pdf).
 - Added [Train your agent](academy/docs/governance.md) with 16 controls and human review of Critical findings, plus a [self-hosted pilot](academy/README.md) for training requests, assessments and renewals.
 - Kept the Security Champions 2.0 exercise IDs, scoring rules and belt criteria unchanged.
 
@@ -60,7 +64,7 @@
 
 ## 1.0 · 21 December 2026
 
-The specialist [AI agent addendum](https://github.com/cvlucian/owasp_top_10_maturity_categories_for_security_champions/pull/2) added the personal agent exercises, dedicated MCP checks, field guide and scoring clarification.
+The specialist [AI agent addendum](https://github.com/cvlucian/security-champions/commit/8abbfa1004622c6342edadb0da9045ed48118335) added the personal agent exercises, dedicated MCP checks, field guide and scoring clarification.
 
 ## Original method · 2020
 

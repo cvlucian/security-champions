@@ -37,8 +37,8 @@ async function request(op,data={}){
 }
 async function refresh(){D=await request('state')}
 const navs=['Study','AI-native','Challenges','Workshop','Decision lab','Training needs','Train your agent',offline?'Resources':'Records','Monthly briefing'];
-const community='https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/';
-const project='https://github.com/cvlucian/owasp_top_10_maturity_categories_for_security_champions/tree/master/academy';
+const community='https://cvlucian.github.io/security-champions/';
+const project='https://github.com/cvlucian/security-champions/tree/master/academy';
 const hosted=offline&&document.documentElement.dataset.edition==='web';
 const localRoutes=offline&&isCustomer()&&typeof location!=='undefined';
 const routing=hosted||localRoutes;
@@ -367,7 +367,7 @@ function records(){
  '<div class="grid">'+card('<h3>Offline practice</h3><p>Save the four linked cases, all 27 courses and workshops, six decision labs and four games in one HTML file. Open it in your browser with JavaScript enabled.</p>'+row([download('Security_Champions_Academy.html','Download HTML')]))+
  card('<h3>Teaching handbook</h3><p>Print The Empty Chair on pages 85–92. See pages 93–94 for token estimates and self-hosting, and pages 95–96 for agent training and memory evidence. Run workshops from pages 37–54 and 68–76. Keep the answer key for the discussion afterwards.</p>'+row([link((hosted?'./':community)+'Security_Champions_Academy_Handbook.pdf','Open 92-page PDF')]))+
  card('<h3>Complete package</h3><p>Includes the six Python workshops, a self-hosted pilot, fictional examples and guidance for reviewers.</p>'+row([download('Security_Champions_Academy_2026-12.zip','Download ZIP')]))+'</div>'+
- row([nx('report','Save practice record'),btn('nav','Open challenges','Challenges','ghost')])+'<h2 class="space">For programme leads</h2><p>'+link(project.replace('/tree/','/blob/')+'/docs/ai-native.md','AI-native curriculum and checks')+' &nbsp; · &nbsp; '+link(project.replace('/tree/','/blob/')+'/docs/market-study.md','Commercial comparison and SWOT')+'</p><p>'+link(project,'Guide and source code')+' &nbsp; · &nbsp; '+link(project.replace('/tree/','/blob/')+'/docs/course-review.md','Review of the original 18 courses')+' &nbsp; · &nbsp; '+link(project+'/labs','Coding workshops')+' &nbsp; · &nbsp; '+link(project+'/docs','Governance and assessment')+'</p>'+
+ row([nx('report','Save practice record'),btn('nav','Open challenges','Challenges','ghost')])+'<h2 class="space">For programme leads</h2><p>'+link(project.replace('/tree/','/blob/')+'/docs/ai-native.md','AI-native curriculum and checks')+'</p><p>'+link(project,'Guide and source code')+' &nbsp; · &nbsp; '+link(project.replace('/tree/','/blob/')+'/docs/course-review.md','Review of the original 18 courses')+' &nbsp; · &nbsp; '+link(project+'/labs','Coding workshops')+' &nbsp; · &nbsp; '+link(project+'/docs','Governance and assessment')+'</p>'+
  call('<b>Practice stays on your device.</b> Save feedback or replay logs before closing this tab. Only a private installation can register requests, assign training and record a reviewer’s decision. Use fictional examples here. Practice grants no certification.')+
  '<p>Independent teaching material by Lucian Corlan. External references belong to their respective publishers. No endorsement is implied.</p>';
  const current=currentRecords(D.tasks),done=current.filter(a=>a.state==='Complete').length;

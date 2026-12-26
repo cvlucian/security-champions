@@ -14,7 +14,7 @@ Anyone with a copy can study, print and practise without tokens. A person withou
 
 Take the smallest useful fictional workload. Agree the recipient, authorised provider, budget, expiry, stop condition and confirmation of delivery. A sponsor may fund permitted usage or run agreed synthetic cases in their own approved environment. Never transfer a personal API key, identity token or restricted credits. A sponsor receives no access to the training register, internal prompts, assessment results or decisions.
 
-Keep sponsor recognition in the private programme register under the [existing contribution rules](https://github.com/cvlucian/owasp_top_10_maturity_categories_for_security_champions/blob/d04b3aaa8a3d102b73ad48016044b849464d890d/docs/contributions.md). Time, useful reviewed AI work and verified AI capacity can each qualify a person as a Champion. No technical belt points arise from the amount donated.
+Keep sponsor recognition in the private programme register under the [existing contribution rules](https://github.com/cvlucian/security-champions/blob/ec63875486f1bfc5a85dbaf20219723cc49a5247/docs/contributions.md). Time, useful reviewed AI work and verified AI capacity can each qualify a person as a Champion. No technical belt points arise from the amount donated.
 
 ## Example of a training exchange
 

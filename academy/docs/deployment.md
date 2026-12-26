@@ -1,6 +1,6 @@
 # Deploy in your own environment
 
-For single-file practice with your own policy, start with the [self-hosting guide](self-hosting.md). The [customer edition builder](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#host) runs in the browser. Continue below for centrally managed assignments and evidence.
+For single-file practice with your own policy, start with the [self-hosting guide](self-hosting.md). The [customer edition builder](https://cvlucian.github.io/security-champions/#host) runs in the browser. Continue below for centrally managed assignments and evidence.
 
 [Academy](../README.md) · [Evidence](evidence.md) · [Governance](governance.md)
 
@@ -8,7 +8,7 @@ The optional [GitHub profile check](ai-native.md#optional-github-profile) in the
 
 ## Local pilot
 
-Use Python 3.11 or later. [Download the Academy package](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/Security_Champions_Academy_2026-12.zip) and unpack it. Run from the directory containing `server.py`. The following example uses a POSIX shell. Windows users can run Python using `py -3` and set environment variables in PowerShell with `$env:SC_DB` and `$env:SC_PROFILE`.
+Use Python 3.11 or later. [Download the Academy package](https://cvlucian.github.io/security-champions/Security_Champions_Academy_2026-12.zip) and unpack it. Run from the directory containing `server.py`. The following example uses a POSIX shell. Windows users can run Python using `py -3` and set environment variables in PowerShell with `$env:SC_DB` and `$env:SC_PROFILE`.
 
 ```sh
 mkdir -p "$HOME/.sc-academy"

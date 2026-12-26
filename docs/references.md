@@ -34,7 +34,7 @@ Numbered references use the edition listed below. For example, API1 means item 1
 | ASVS | [OWASP ASVS 5.0.0](https://asvs.owasp.org/) | Select detailed application requirements for a local review. | Local verification depth |
 | GUIDE | [OWASP Security Champions Guide](https://securitychampions.owasp.org/) | Programme sponsorship, engagement and community. | Programme design |
 | SAMM | [OWASP SAMM, Education and Guidance](https://owaspsamm.org/model/governance/education-and-guidance/stream-b/) | Consider organisational practices separately from individual awards. | Programme design |
-| ORIGIN | [Original project README, 2020](https://github.com/cvlucian/owasp_top_10_maturity_categories_for_security_champions/blob/f6dc45d26a926dac28b3a8853a1f876908845bca/README.md) | The ten contribution areas, original method and belt thresholds. | Programme design |
+| ORIGIN | [Original project README, 2020](https://github.com/cvlucian/security-champions/blob/8f755b692f0dd787431cf5ab1d9991230926a18c/README.md) | The ten contribution areas, original method and belt thresholds. | Programme design |
 | SHEET | [Original Google Sheet](https://docs.google.com/spreadsheets/d/1Dfb-wDPqqpTDejEnIxmv9MWyFDD0gUsJf-45zrJ-GKs/edit) | Original G13 calculation and earlier-step rule. The source credits and rights remain in force. | Programme design |
 
 ## Decisions about scope

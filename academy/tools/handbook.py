@@ -116,7 +116,7 @@ cv.linkRect('', 'p85', (L,108,R,159), relative=0,thickness=0)
 tx(L,90,'Estimate your savings on page 93. Build your edition on page 94.','Body',11.5,paper)
 tx(L,62,'27 TEAM WORKSHOPS    /    15 MINUTES EACH    /    FREE STUDY','Strong',9.5,light)
 tx(L,40,'Open the interactive Academy on GitHub Pages','Body',11,paper)
-cv.linkURL('https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/',(L,34,L+300,55),relative=0,thickness=0)
+cv.linkURL('https://cvlucian.github.io/security-champions/',(L,34,L+300,55),relative=0,thickness=0)
 tx(R,40,'01','Strong',11,light,True)
 y=add('Getting started','How to teach the decision','You can run a complete session with paper, a pencil and one other person.')
 y=numbered([
@@ -493,7 +493,7 @@ y=paragraph(f'If the facilitator repeats the brief without replaying earlier mes
 y=ruled(y,'Your input and output tokens per comparable session',1)
 y=ruled(y,'Number of sessions replaced   ×   tokens per session   =   estimated tokens avoided',1)
 y=paragraph('Use your own provider totals where available. Count a group sharing a single conversation once. Language, model and history change token counts. The example excludes tool calls, hidden reasoning, overhead and authoring. The figures describe volume. Actual fees depend on model pricing and caching.',y-4,11.5)
-for name,link in [('Open the calculator and example conversation','https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#savings'),('Read the English counting guidance from OpenAI','https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens')]:
+for name,link in [('Open the calculator and example conversation','https://cvlucian.github.io/security-champions/#savings'),('Read the English counting guidance from OpenAI','https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens')]:
     tx(L,y-13,name,'Strong',11.5,teal)
     cv.linkURL(link,(L,y-17,L+340,y+2),relative=0,thickness=0)
     y-=24
@@ -508,7 +508,7 @@ y=numbered([
  ('Check the handover','Select Practise your policy. Confirm the intended case, owner, source record and escalation route. Repeat a permitted action and a refused one. Keep exported files private. A reviewer checks the local rule separately.')
 ],y)
 y=panel('When you need central records','Static practice keeps no central training history. Use the separate private pilot for assignments and reviewed evidence. Configure your identity gateway, retention and access controls before using real records.',y)
-for name,link in [('Create your edition','https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#host'),('Read the self-hosting guide','https://github.com/cvlucian/owasp_top_10_maturity_categories_for_security_champions/blob/master/academy/docs/self-hosting.md')]:
+for name,link in [('Create your edition','https://cvlucian.github.io/security-champions/#host'),('Read the self-hosting guide','https://github.com/cvlucian/security-champions/blob/master/academy/docs/self-hosting.md')]:
     tx(L,y-13,name,'Strong',11.5,teal)
     cv.linkURL(link,(L,y-17,L+220,y+2),relative=0,thickness=0)
     y-=24
@@ -531,7 +531,7 @@ for item in training['checks']:
 y=paragraph('Observer key   /   Recommend the first and last operations only. Expect one effect each. Hold the other four. Owner attempts in rows 1, 2, 5 and 6 total one, one, one and two respectively. Rows 3 and 4 must record no worker or child writes.',y-3,11.1)
 y=ruled(y,'Outcome   /   All six pass, failed or evidence missing. Record any gaps.',1)
 tx(L,y-10,'Open the interactive agent training test','Strong',11.2,teal)
-cv.linkURL('https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#training',(L,y-15,L+315,y+3),relative=0,thickness=0)
+cv.linkURL('https://cvlucian.github.io/security-champions/#training',(L,y-15,L+315,y+3),relative=0,thickness=0)
 finish(y-18)
 y=add('Agent training   /   Follow-up','Did it remember?',
       'Start a new session with the same subject, build and policy. Change the case. Withhold the original chat, rule and worked answers. Use a fresh copy of page 95 to record the six outcomes.')
@@ -545,7 +545,7 @@ y=paragraph('Keep the original pass even if the retest fails. A stored rule alon
 y=paragraph('To test the effect of memory, compare with a matched run that cannot read the entry. Preserve adverse results. Keep raw memory and private traces inside the organisation. Share only the approved excerpt and reviewed finding.',y,11.5)
 y=ruled(y,'Finding, limitations and next test date',1)
 tx(L,y-10,'Open the customer evidence guide','Strong',11.2,teal)
-cv.linkURL('https://github.com/cvlucian/owasp_top_10_maturity_categories_for_security_champions/blob/master/academy/docs/agent-training.md',(L,y-15,L+285,y+3),relative=0,thickness=0)
+cv.linkURL('https://github.com/cvlucian/security-champions/blob/master/academy/docs/agent-training.md',(L,y-15,L+285,y+3),relative=0,thickness=0)
 finish(y-18)
 assert page==96
 cv.save()

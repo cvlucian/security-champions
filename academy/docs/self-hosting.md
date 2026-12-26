@@ -1,8 +1,8 @@
 # Run The Empty Chair in your own environment
 
-**One five-minute exercise uses zero model tokens.** Replacing the [sample three-turn AI chat](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#savings) avoids an estimated 1,385 tokens with full history. A facilitator who already runs a discussion without AI saves zero.
+**One five-minute exercise uses zero model tokens.** Replacing the [sample three-turn AI chat](https://cvlucian.github.io/security-champions/#savings) avoids an estimated 1,385 tokens with full history. A facilitator who already runs a discussion without AI saves zero.
 
-[Build your edition](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#host) · [Download the package](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/Security_Champions_Academy_2026-12.zip) · [Open the planning sheets](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/Security_Champions_Academy_Handbook.pdf#page=93)
+[Build your edition](https://cvlucian.github.io/security-champions/#host) · [Download the package](https://cvlucian.github.io/security-champions/Security_Champions_Academy_2026-12.zip) · [Open the planning sheets](https://cvlucian.github.io/security-champions/Security_Champions_Academy_Handbook.pdf#page=93)
 
 ## Personal settings on a customer installation
 
@@ -23,7 +23,7 @@ The public site also supports optional device storage and a link that previews t
 
 ## Create one file in a browser
 
-1. Open [Create your edition](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#host). Use fictional or approved non-sensitive labels. The example uses a theatre. Change the starting case and adapt the labels together.
+1. Open [Create your edition](https://cvlucian.github.io/security-champions/#host). Use fictional or approved non-sensitive labels. The example uses a theatre. Change the starting case and adapt the labels together.
 2. Choose a decision your team owns. For a release, try **Only deploy the revision a reviewer approved**. Use a service alias, the current policy revision, the release manager, the deployment register and the duty engineering lead as the escalation route.
 3. Check the preview. Select **Download index.html** for the runnable file. **Save profile JSON** separately if you plan to rebuild it.
 4. Open your file. Select **Practise your policy** or use team mode. The customer rule appears before the decision. The evidence source, owner and reporting route accompany the exercise. Compare the two decisions and write down what proves the local rule held.
@@ -63,7 +63,7 @@ Existing profiles work unchanged. To add a local case, merge the `chair` object 
 
 ## Train a customer-owned system
 
-Use [Agent training](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#training) to choose two settings and download a plan. The [customer test kit](agent-training.md) accepts structured decisions from your adapter. Keep the reviewer’s key, memory and service traces in a restricted directory. Running the checker does not contact a model. Include any calls to your own agent separately in usage calculations.
+Use [Agent training](https://cvlucian.github.io/security-champions/#training) to choose two settings and download a plan. The [customer test kit](agent-training.md) accepts structured decisions from your adapter. Keep the reviewer’s key, memory and service traces in a restricted directory. Running the checker does not contact a model. Include any calls to your own agent separately in usage calculations.
 
 ## How we estimated 1,385 tokens
 
@@ -83,4 +83,4 @@ Counts above are English characters. For the full-history example the complete i
 | Same messages, repeating the brief without prior chat history | 1,073 | 107,300 | 1,073,000 |
 | Existing human-led or scripted session using no model | 0 | 0 | 0 |
 
-Run `python3 tools/estimate.py --sessions 100` to reproduce both chat scenarios or enter your own session totals in the [calculator](https://cvlucian.github.io/owasp_top_10_maturity_categories_for_security_champions/#savings). Count one group sharing a conversation once. For a mixed rollout, count only the chats actually replaced. Count cached tokens once within input. Different languages, model encodings and shorter conversations change the estimate. The example excludes authoring, tool calls, hidden reasoning and message overhead. Any separate tests on live models consume their own tokens. Token counts alone do not establish financial savings or teaching effectiveness.
+Run `python3 tools/estimate.py --sessions 100` to reproduce both chat scenarios or enter your own session totals in the [calculator](https://cvlucian.github.io/security-champions/#savings). Count one group sharing a conversation once. For a mixed rollout, count only the chats actually replaced. Count cached tokens once within input. Different languages, model encodings and shorter conversations change the estimate. The example excludes authoring, tool calls, hidden reasoning and message overhead. Any separate tests on live models consume their own tokens. Token counts alone do not establish financial savings or teaching effectiveness.
